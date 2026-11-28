@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.truthspine/truthspine",
   "title": "TruthSpine",
-  "description": "Every chat checks your project before it answers. Needs the TruthSpine app: truthspine.app/download",
-  "version": "0.2.2",
-  "websiteUrl": "https://truthspine.app/",
+  "description": "Your project’s memory, kept automatically on your computer and used by every AI tool you connect.",
+  "version": "0.2.3",
+  "websiteUrl": "https://truthspine.app/?utm_source=mcp-registry&utm_medium=directory",
   "repository": {
     "url": "https://github.com/TimeProofLabs/truthspine-app",
     "source": "github"
