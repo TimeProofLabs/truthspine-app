@@ -1,5 +1,9 @@
 # Changelog
 
+## Connectors 0.2.4 (2026-12-22)
+
+- Housekeeping only: comments are removed from the scripts, with no change to how the connectors work.
+
 ## Connectors 0.2.2 (2026-11-07)
 
 - The connectors describe TruthSpine in the new wording, and they use the short tool names the app gives: `attach`, `consult`, `record` and `history`.

@@ -3,7 +3,7 @@
   "name": "app.truthspine/truthspine",
   "title": "TruthSpine",
   "description": "Your project’s memory, kept automatically on your computer and used by every AI tool you connect.",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "websiteUrl": "https://truthspine.app/?utm_source=mcp-registry&utm_medium=directory",
   "repository": {
     "url": "https://github.com/TimeProofLabs/truthspine-app",
@@ -12,8 +12,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/TimeProofLabs/truthspine-app/releases/download/v0.2.2/truthspine-0.2.2.mcpb",
-      "fileSha256": "14356f984f051172a20cc2f8cb00023d2553dbefefdb14c69eefafd14b35c455",
+      "identifier": "https://github.com/TimeProofLabs/truthspine-app/releases/download/v0.2.4/truthspine-0.2.4.mcpb",
+      "fileSha256": "579ed59ac7273f78abacf09ae66fc9893750e354bf1edf48b56d9cc450d61d53",
       "transport": {
         "type": "stdio"
       }
@@ -21,7 +21,7 @@
     {
       "registryType": "npm",
       "identifier": "@timeprooflabs/truthspine-mcp",
-      "version": "0.2.2",
+      "version": "0.2.4",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
